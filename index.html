@@ -39,6 +39,13 @@ dialog{background:var(--card);color:var(--tx);border:1px solid var(--ac);border-
 dialog label{display:block;padding:10px 0}
 dialog input{accent-color:var(--ac);margin-right:10px}
 .c{flex-wrap:wrap}
+.c{flex-wrap:nowrap;gap:6px}
+.c button{padding:10px;white-space:nowrap}
+#rep{font-size:1.5rem;line-height:1;min-width:48px}
+.c{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.c button{height:44px;padding:0;min-width:0;border-radius:999px;background:var(--ac);color:#000;font-size:14px;font-weight:700}
+.c #rep{font-size:1.6rem}
+.c button[aria-pressed=true]{background:#fff;color:#c4101c}
 </style>
 </head>
 <body>
@@ -58,7 +65,7 @@ dialog input{accent-color:var(--ac);margin-right:10px}
 <button id="prev">Anterior</button>
 <button id="next">Siguiente</button>
 <button id="shuf" aria-pressed="false">Aleatorio</button>
-<button id="rep" aria-pressed="false">Repetir</button>
+<button id="rep" aria-pressed="false" aria-label="Repetir canción">∞</button>
 </div>
 </div></footer>
 <script>
